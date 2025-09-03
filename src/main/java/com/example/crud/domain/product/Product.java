@@ -3,17 +3,16 @@ package com.example.crud.domain.product;
 import jakarta.persistence.*;
 import lombok.*;
 
-import java.util.UUID;
 
-@Table(name="product")
-@Entity(name="product")
+@Table(name = "products")
+@Entity(name = "products")
 @Getter
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
 @EqualsAndHashCode(of = "id")
 public class Product {
-    @Id @GeneratedValue(strategy = GenerationType.UUID)
+    @Id    @GeneratedValue(strategy = GenerationType.UUID)
     private String id;
 
     private String name;
@@ -21,10 +20,10 @@ public class Product {
     private Integer price_in_cents;
 
     private Boolean active;
-
     public Product(RequestProduct requestProduct){
         this.name = requestProduct.name();
         this.price_in_cents = requestProduct.price_in_cents();
         this.active = true;
     }
 }
+

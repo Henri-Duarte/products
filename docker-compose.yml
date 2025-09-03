@@ -9,7 +9,7 @@ services:
     environment:
       POSTGRES_USER: fernandakipper
       POSTGRES_PASSWORD: password
-      POSTGRES_DB: product
+      POSTGRES_DB: products
     ports:
       - "5432:5432"
     networks:
